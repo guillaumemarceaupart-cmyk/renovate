@@ -86,6 +86,7 @@ export interface CommitFilesConfig {
   message: string | string[];
   force?: boolean;
   platformCommit?: PlatformCommitOptions;
+  pushOptions?: string[];
   /** Only needed by Gerrit platform */
   prTitle?: string;
   /** Only needed by Gerrit platform */

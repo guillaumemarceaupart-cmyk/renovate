@@ -1332,6 +1332,7 @@ export async function commitFiles(
       const pushResult = await pushCommit({
         sourceRef: commitConfig.branchName,
         files: commitConfig.files,
+        pushOptions: commitConfig.pushOptions,
       });
       // v8 ignore else -- TODO: add test #40625
       if (pushResult) {

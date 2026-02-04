@@ -60,6 +60,7 @@ export function commitFilesToBranch(
     message: config.commitMessage!,
     force: !!config.forceCommit,
     platformCommit: config.platformCommit,
+    pushOptions: config.gitPushOption ? [config.gitPushOption] : undefined,
     // Only needed by Gerrit platform
     prTitle: config.prTitle,
     // Only needed by Gerrit platform

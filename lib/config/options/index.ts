@@ -1204,6 +1204,12 @@ const options: Readonly<RenovateOptions>[] = [
     stage: 'repository',
   },
   {
+    name: 'gitPushOption',
+    description: 'Add the option --push-option= to the git push command.',
+    type: 'string',
+    stage: 'branch',
+  },
+  {
     name: 'gitTimeout',
     description:
       'Configure the timeout with a number of milliseconds to wait for a Git task.',

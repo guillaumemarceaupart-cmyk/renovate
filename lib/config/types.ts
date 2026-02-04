@@ -96,6 +96,7 @@ export interface RenovateSharedConfig {
   followTag?: string;
   force?: RenovateConfig;
   gitIgnoredAuthors?: string[];
+  gitPushOption?: string;
   group?: GroupConfig;
   groupName?: string;
   groupSlug?: string;
